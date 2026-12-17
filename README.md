@@ -1,15 +1,30 @@
 # OverLap (tinkerglass mod)
 
 Your lap times from the [OverLap](https://overlapfpv.com) iPhone app, over the live FPV feed on DJI Goggles 3.
-The phone times the laps with its camera at the gate. Over Wi-Fi it sends the goggles a few bytes per update,
-and the goggles draw the lap card themselves on the overlay plane (GFX1), under DJI's own OSD.
 
 ![A new best lap](docs/images/lap-best.jpg)
 ![The race result](docs/images/race-done.jpg)
 
+## What does what
+
+```
+camera at the gate ─┐
+FPVGate timer ──────┼─▶ OverLap iPhone app ──Wi-Fi (UDP)──▶ this mod ──▶ lap card in the goggles
+RotorHazard timer ──┘    (the lap timer)
+```
+
+- **The OverLap iPhone app is the lap timer.** It times the laps with the phone's camera at the gate, or takes them
+  from an FPVGate or RotorHazard timer it is connected to (Settings › At the field in the app). It keeps the race,
+  your bests and PBs, and works out what the card should say.
+- **This mod only shows what the app sends.** It does not time anything and does not talk to FPVGate or RotorHazard.
+  The app sends it a few bytes per update over Wi-Fi, and the goggles draw the card themselves on the overlay plane
+  (GFX1), under DJI's own OSD.
+- So you need the app (free on the App Store), with its race screen open, on the same Wi-Fi as the goggles. With an
+  FPVGate or RotorHazard timer, connect the timer to the app, not to the goggles.
+
 ## Use it
 
-1. Install it from the tinkerglass marketplace (it needs the **Network** mod).
+1. Install it from the tinkerglass marketplace (it needs the **Network** mod), and OverLap on the iPhone.
 2. On the goggles: More → Tinkerglass → Apps → **Network** on (hotspot by default, `192.168.4.1`), then
    **OverLap** on.
 3. Join the iPhone to the `tinkerglass` hotspot, or join the goggles to the phone's network (Network → Mode → join).

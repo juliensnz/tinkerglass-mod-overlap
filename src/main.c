@@ -34,7 +34,7 @@
 #include "tg_status.h"
 #include "widget.h"
 
-#define VERSION "0.4.0"           /* mod.json's (test/run.sh checks) */
+#define VERSION "0.4.1"           /* mod.json's (test/run.sh checks) */
 #define LOST_MS 3000            /* no state for this long while racing: NO LINK, the clock freezes */
 #define GONE_MS 15000           /* no state for this long: the card goes away */
 #define ARHOME_IDLE_MS 30000    /* dji_arhome comes back once no card has shown for this long (it is stopped once, not per card) */

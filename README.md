@@ -2,8 +2,8 @@
 
 Your lap times from the [OverLap](https://overlapfpv.com) iPhone app, over the live FPV feed on DJI Goggles 3.
 
-![A new best lap](docs/images/lap-best.jpg)
-![The race result](docs/images/race-done.jpg)
+![A new best lap](docs/screenshots/lap-best.jpg)
+![The race result](docs/screenshots/race-done.jpg)
 
 ## What does what
 
